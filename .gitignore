@@ -1,0 +1,858 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+.nyc_output
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Firebase
+firebase-debug.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+tmp/
+temp/
+
+# Docker
+.dockerignore
+
+# Local development
+.local
+
+# Package manager lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Testing
+.jest/
+
+# Deployment
+deploy/
+
+# Certificates
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Backup files
+*.bak
+*.backup
+
+# Archive files
+*.zip
+*.tar
+*.gz
+*.rar
+
+# Temporary upload files
+uploads/
+temp-uploads/
+
+# User data
+user_data/
+user_uploads/
+
+# Cache
+.cache/
+.cache-main
+.cache-loader
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Firebase hosting
+firebase.json
+.firebaserc
+
+# Netlify
+.netlify/
+dist/
+
+# Vercel
+.vercel
+
+# AWS
+.aws/
+
+# Google Cloud
+.google/
+
+# Heroku
+.heroku/
+
+# Railway
+.railway/
+
+# Render
+.render/
+
+# Supabase
+.supabase/
+
+# Platform.sh
+.platform/
+
+# Docker files
+.dockerignore
+
+# Kubernetes
+.k8s/
+*.kubeconfig
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+
+# Ansible
+ansible.cfg
+inventory
+*.retry
+
+# Chef
+*.chef/
+Berksfile
+Berksfile.lock
+
+# Puppet
+*.pp
+manifests/
+modules/
+
+# Salt
+*.sls
+*.yaml
+*.yml
+pillar/
+salt/
+
+# Azure
+.azure/
+*.publishsettings
+
+# Azure DevOps
+.vs/
+
+# GitHub Actions
+.github/
+
+# GitLab CI
+.gitlab-ci.yml
+.gitlab/
+
+# CircleCI
+.circleci/
+
+# Travis CI
+.travis.yml
+
+# AppVeyor
+appveyor.yml
+
+# Codecov
+codecov.yml
+
+# Coveralls
+coveralls.yml
+
+# Code Climate
+.codeclimate.yml
+
+# SonarQube
+sonar-project.properties
+
+# Jenkins
+Jenkinsfile
+jenkins/
+
+# Bamboo
+bamboo-*
+
+# TFS
+*.tfsconfig
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.sln.backup
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln.docstates
+*.docstate
+
+# Rider
+*.sln.iml
+*.idea/
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.xcuserstate
+
+# Android
+*.apk
+*.aab
+*.keystore
+*.jks
+build/
+.gradle/
+local.properties
+*.iml
+.cxx/
+externalNativeBuild/
+cmake/
+
+# iOS
+*.xcworkspace
+*.xcodeproj
+*.xcodeproj/project.pbxuser
+*.xcodeproj/project.xcworkspace
+*.xcodeproj/xcuserdata
+*.xcworkspace/xcuserdata
+*.xcworkspace/xcuserdata
+*.xcodeproj/xcworkspace
+*.xcodeproj/project.xcworkspace
+ios/Pods/
+ios/build/
+
+# Flutter
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# React Native
+android/app/build/
+ios/build/
+*.orig
+*.jks
+*.p8
+*.key
+*.p12
+*.pk8
+*.log
+*.orig
+*.ipa
+*.dSYM
+*.xcodeproj
+*.xcworkspace
+*.lock
+*.hmap
+*.tgz
+*.ipa
+*.dSYM.zip
+*.hmap
+*.jsbundle
+*.p8
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcworkspacedata
+*.xccheckout
+*.xcscmblueprint
+
+# Node.js
+.npm/
+.eslintcache
+.stylelintcache
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.coverage.*
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Ruby
+*.gem
+/.config
+/coverage/
+/spec/reports/
+/spec/examples.txt
+/test/tmp/
+/test/version_tmp/
+/tmp/
+*.rbc
+/.sass-cache/
+/public/assets/
+/vendor/bundle/
+/packaging
+*.bundle
+*.so
+*.o
+*.a
+
+# Go
+vendor/
+*.test
+*.out
+*.prof
+
+# Rust
+/target/
+Cargo.lock
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+*.iml
+.idea/
+*.ipr
+*.iws
+.vscode/
+
+# Kotlin
+*.iml
+*.kotlin_modular
+.idea
+build
+out
+
+# Scala
+target/
+project/target/
+project/project/target/
+lib/
+dist/
+*.class
+*.jar
+
+# PHP
+composer.phar
+/vendor/
+*.log
+.phpunit.result.cache
+.cache.php
+*.cover
+.phpunit.xml
+.php_cs
+.php_cs.cache
+.phpunit.result.cache
+*.log
+coverage.xml
+*.log
+.env
+.env.*
+
+# Ruby on Rails
+*.log
+*.sqlite
+*.sqlite3
+*.db
+coverage/
+tmp/
+.capistrano/
+public/system/
+public/assets/
+vendor/bundle/
+spec/tmp/
+.rvmrc
+
+# Laravel
+storage/*.key
+bootstrap/cache/
+public/storage
+vendor/
+npm-debug.log
+yarn-error.log
+Homestead.json
+.env.*
+
+# Symfony
+/var/cache/
+/var/logs/
+/vendor/
+/build
+.phpunit.result.cache
+.phpunit.xml.dist
+coverage
+.php_cs
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+static/
+media/
+
+# Flask
+instance/
+.webassets-cache
+
+# Bottle
+files.db
+__pycache__/
+
+# CodeIgniter
+application/cache/
+application/logs/
+application/tmp/
+writable/
+
+# CakePHP
+/tmp/
+/logs/
+/tests/
+
+# Laravel Nova
+nova/
+
+# Next.js
+.next/
+out/
+
+# Nuxt.js
+.nuxt/
+dist/
+
+# Svelte
+.svelte-kit/
+build/
+
+# Vue.js
+dist/
+.vuepress/dist/
+dist-ssr/
+coverage/
+
+# Angular
+.angular/
+node_modules/
+dist/
+coverage/
+
+# React
+build/
+dist/
+coverage/
+
+# Ember
+dist/
+tmp/
+bower_components/
+
+# Meteor
+.meteor/
+local/
+.tmp/
+upload/
+
+# Gatsby
+.cache/
+public/
+node_modules/
+
+# Grunt
+gruntfile.js
+
+# Webpack
+dist/
+build/
+.webpack/
+
+# Bower
+bower_components/
+
+# Vite
+dist/
+.vite/
+
+# SvelteKit
+.svelte-kit/
+build/
+
+# SolidStart
+dist/
+server/
+
+# Remix
+public/build/
+*.tsbuildinfo
+
+# Vercel
+.vercel
+dist/
+
+# Netlify
+.netlify
+public/
+
+# Build artifacts
+*.tgz
+*.tar.gz
+*.zip
+*.tar.bz2
+*.rar
+*.7z
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Archive files
+*.tar
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zip
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+*.dbf
+*.paradox
+*.dbx
+*.wdb
+*.kexd
+*.kdb
+*.pdb
+*.cdb
+*.db2
+*.fdb
+*.sqlite
+*.sqlite3
+*.db3
+*.dbf
+*.mdb
+*.accdb
+*.frm
+*.myd
+*.myi
+*.ibd
+*.mdf
+*.ndf
+*.ldf
+*.sdf
+*.dbf
+*.naf
+*.ndb
+*.db
+*.dbm
+*.dbx
+*.gdb
+*.fdb
+*.sqlite
+*.sqlite3
+*.db3
+*.dbf
+*.wdb
+*.kexd
+*.kdb
+*.pdb
+*.cdb
+*.db2
+*.fdb
+*.sqlite
+*.sqlite3
+*.db3
+*.dbf
+*.mdb
+*.accdb
+*.frm
+*.myd
+*.myi
+*.ibd
+*.mdf
+*.ndf
+*.ldf
+*.sdf
+*.dbf
+*.naf
+*.ndb
+*.db
+*.dbm
+*.dbx
+*.gdb
+*.fdb
+
+# Certificate files
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.p7b
+*.p7s
+*.csr
+*.crl
+*.der
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.p7b
+*.p7s
+*.csr
+*.crl
+*.der
+
+# Private keys
+*.key
+*.pem
+*.p12
+*.pfx
+
+# SSL/TLS certificates
+*.crt
+*.cer
+*.pem
+*.p7b
+*.p7s
+*.csr
+*.crl
+*.der
+
+# Code signing certificates
+*.pfx
+*.p12
+*.p7b
+*.p7s
+
+# Personal information
+*.p12
+*.pfx
+*.key
+*.pem
+*.crt
+*.cer
+*.p7b
+*.p7s
+*.csr
+*.crl
+*.der
+
+# Financial data
+*.csv
+*.xlsx
+*.xls
+*.json
+*.xml
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.txt
+*.csv
+*.tsv
+*.json
+*.xml
+*.yaml
+*.yml
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+*.dbf
+*.paradox
+*.dbx
+*.wdb
+*.kexd
+*.kdb
+*.pdb
+*.cdb
+*.db2
+*.fdb
+
+# User data
+user_data/
+user_uploads/
+*.json
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.txt
+*.csv
+*.tsv
+*.json
+*.xml
+*.yaml
+*.yml
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+*.dbf
+*.paradox
+*.dbx
+*.wdb
+*.kexd
+*.kdb
+*.pdb
+*.cdb
+*.db2
+*.fdb
+
+# Financial data
+*.csv
+*.xlsx
+*.xls
+*.json
+*.xml
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.txt
+*.csv
+*.tsv
+*.json
+*.xml
+*.yaml
+*.yml
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+*.dbf
+*.paradox
+*.dbx
+*.wdb
+*.kexd
+*.kdb
+*.pdb
+*.cdb
+*.db2
+*.fdb
+
+# Personal information
+*.json
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.txt
+*.csv
+*.tsv
+*.json
+*.xml
+*.yaml
+*.yml
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+*.dbf
+*.paradox
+*.dbx
+*.wdb
+*.kexd
+*.kdb
+*.pdb
+*.cdb
+*.db2
+*.fdb
